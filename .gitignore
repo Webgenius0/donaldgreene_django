@@ -4,7 +4,6 @@ env/
 .Python
 
 # Environment Variables
-.env
 
 # Compiled Python Files
 __pycache__/
@@ -48,7 +47,6 @@ coverage.xml
 .hypothesis/
 
 # IDE Directories
-.vscode/
 .spyderproject/
 .ropeproject/
 
@@ -64,3 +62,5 @@ celerybeat-schedule
 # Django Migrations
 *.pyc
 migrations/
+config.bat
+node_modules
