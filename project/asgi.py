@@ -6,6 +6,8 @@ from channels.auth import AuthMiddlewareStack
 from chat.routing import websocket_urlpatterns
 from chat.middleware import JWTAuthMiddleware
 
+import utils.transport
+import utils.session
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'project.settings')
 
 
